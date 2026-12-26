@@ -16,3 +16,6 @@ python-dotenv
 # Hugging Face
 langchain-huggingface
 sentence-transformers
+
+# Pydantic
+pydantic
