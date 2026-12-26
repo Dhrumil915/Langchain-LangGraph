@@ -1,0 +1,17 @@
+
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-groq
+
+# Google Gemini
+langchain-google-genai
+google-generativeai
+
+# Environment Variables
+python-dotenv
+
+# Hugging Face
+langchain-huggingface
+sentence-transformers
