@@ -4,6 +4,7 @@ langchain
 langchain-core
 langchain-community
 langchain-groq
+langchain-classic
 
 # Google Gemini
 langchain-google-genai
