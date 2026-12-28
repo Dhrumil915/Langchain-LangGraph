@@ -28,4 +28,5 @@ jq
 
 # HTML
 lxml
-BeautifulSoup
+
+tiktoken
