@@ -1,0 +1,5 @@
+Artificial Intelligence is transforming the world.
+Python is widely used for AI development.
+LangChain helps developers build LLM applications.
+RAG improves answers using external documents.
+AI agents can perform tasks using tools.

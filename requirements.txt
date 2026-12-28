@@ -19,3 +19,13 @@ sentence-transformers
 
 # Pydantic
 pydantic
+
+# PDF
+pypdf
+
+# JSON
+jq
+
+# HTML
+lxml
+BeautifulSoup

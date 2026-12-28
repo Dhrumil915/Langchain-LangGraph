@@ -1,0 +1,122 @@
+{
+  "company": {
+    "name": "TechNova Solutions",
+    "founded": 2020,
+    "headquarters": "Mumbai, India",
+    "departments": [
+      {
+        "dept_id": 1,
+        "dept_name": "Engineering",
+        "location": "Building A"
+      },
+      {
+        "dept_id": 2,
+        "dept_name": "Marketing",
+        "location": "Building B"
+      },
+      {
+        "dept_id": 3,
+        "dept_name": "Human Resources",
+        "location": "Building C"
+      },
+      {
+        "dept_id": 4,
+        "dept_name": "Finance",
+        "location": "Building C"
+      },
+      {
+        "dept_id": 5,
+        "dept_name": "Sales",
+        "location": "Building B"
+      }
+    ],
+    "employees": [
+      {
+        "emp_id": 1,
+        "first_name": "Aarav",
+        "last_name": "Sharma",
+        "email": "aarav.sharma@company.com",
+        "job_title": "Senior Software Engineer",
+        "salary": 95000.0,
+        "hire_date": "2022-03-15",
+        "dept_id": 1
+      },
+      {
+        "emp_id": 2,
+        "first_name": "Priya",
+        "last_name": "Patel",
+        "email": "priya.patel@company.com",
+        "job_title": "Backend Developer",
+        "salary": 82000.0,
+        "hire_date": "2023-06-01",
+        "dept_id": 1
+      },
+      {
+        "emp_id": 3,
+        "first_name": "Rohan",
+        "last_name": "Verma",
+        "email": "rohan.verma@company.com",
+        "job_title": "DevOps Engineer",
+        "salary": 88000.0,
+        "hire_date": "2021-11-10",
+        "dept_id": 1
+      },
+      {
+        "emp_id": 4,
+        "first_name": "Neha",
+        "last_name": "Desai",
+        "email": "neha.desai@company.com",
+        "job_title": "Marketing Manager",
+        "salary": 78000.0,
+        "hire_date": "2020-08-22",
+        "dept_id": 2
+      },
+      {
+        "emp_id": 5,
+        "first_name": "Kabir",
+        "last_name": "Mehta",
+        "email": "kabir.mehta@company.com",
+        "job_title": "Content Strategist",
+        "salary": 62000.0,
+        "hire_date": "2024-01-12",
+        "dept_id": 2
+      },
+      {
+        "emp_id": 6,
+        "first_name": "Ananya",
+        "last_name": "Iyer",
+        "email": "ananya.iyer@company.com",
+        "job_title": "HR Specialist",
+        "salary": 65000.0,
+        "hire_date": "2022-09-05",
+        "dept_id": 3
+      }
+    ],
+    "projects": [
+      {
+        "project_id": 1,
+        "project_name": "Cloud Migration",
+        "start_date": "2025-01-10",
+        "budget": 150000.0,
+        "status": "In Progress",
+        "dept_id": 1
+      },
+      {
+        "project_id": 2,
+        "project_name": "Mobile App Redesign",
+        "start_date": "2025-03-01",
+        "budget": 95000.0,
+        "status": "In Progress",
+        "dept_id": 1
+      },
+      {
+        "project_id": 3,
+        "project_name": "Q4 Brand Campaign",
+        "start_date": "2025-09-15",
+        "budget": 60000.0,
+        "status": "Completed",
+        "dept_id": 2
+      }
+    ]
+  }
+}
