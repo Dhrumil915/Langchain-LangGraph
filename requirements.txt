@@ -46,3 +46,10 @@ langchain-redis
 
 # Retriever
 rank_bm25
+
+# tavily
+langchain-tavily
+tavily-python
+
+# SQL
+sqlalchemy
