@@ -43,3 +43,6 @@ psycopg[binary]
 
 # Redis
 langchain-redis
+
+# Retriever
+rank_bm25
