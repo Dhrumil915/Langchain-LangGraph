@@ -30,3 +30,16 @@ jq
 lxml
 
 tiktoken
+
+# Vector Store
+langchain-chroma
+faiss-cpu
+langchain-pinecone
+pinecone
+
+# PGVector
+langchain-postgres
+psycopg[binary]
+
+# Redis
+langchain-redis
