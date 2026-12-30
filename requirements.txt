@@ -53,3 +53,7 @@ tavily-python
 
 # SQL
 sqlalchemy
+
+# LangGraph
+ipython
+langgraph
